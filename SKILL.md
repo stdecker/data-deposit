@@ -17,7 +17,7 @@ Establish:
 
 - **Data type and size.** This decides the repository more than anything else does.
 - **Human subjects involved?** If yes, stop and sort this out first: consent language, identifiability, HIPAA, and whether the data belong in a controlled-access repository (dbGaP) rather than an open one. A deposit that the consent didn't cover is not fixable after the fact. Check the consent form before the repository — `irb-consent` covers what to look for.
-- **Who owns it.** Company data has release decisions attached that aren't Stephen's alone to make. Raise it rather than assuming an industry dataset can be deposited.
+- **Who owns it.** Company data has release decisions attached that aren't the user's alone to make. Raise it rather than assuming an industry dataset can be deposited.
 - **What already requires something**: the journal's policy, the funder's terms, an institutional policy, and anything a reviewer has specifically asked for.
 
 A journal's data policy is part of its author guidelines, so if a `journal-fit` profile exists for the target journal in `~/.claude/journal-profiles/`, the requirement may already be recorded there. If not, fetch the policy and add it.
@@ -64,4 +64,4 @@ Match the journal's required wording or template where it has one — several pu
 
 The repository recommendation with the reason, what's needed to submit and what's still missing, then the accession and dates once there is one, then the drafted statements. Keep anything the user has to do themselves — account creation, agreeing to terms, release approval — in a short separate list, since those need their credentials and their decision.
 
-Don't create repository accounts, agree to submission terms, or release a held dataset. Those are Stephen's to do.
+Don't create repository accounts, agree to submission terms, or release a held dataset. Those are the user's to do.

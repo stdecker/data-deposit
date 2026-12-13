@@ -31,3 +31,13 @@ Two places it stops rather than proceeding: human-subjects data, where consent c
 ## Status
 
 Not yet run on a real deposit.
+
+## License
+
+Copyright (C) 2026 Stephen Decker
+
+Licensed under the GNU General Public License v3.0. See [LICENSE](LICENSE).
+
+You may use, modify and redistribute this, including commercially. Derivative
+works must carry the same license and keep this notice, so the credit and the
+freedoms travel together.
