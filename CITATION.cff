@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "data-deposit: research data deposition and availability statements"
+abstract: "Selects a repository, prepares the submission with the metadata that actually causes rejections, obtains accessions before a manuscript is submitted, and drafts the data availability statement, code availability statement and the inputs to an NIH Data Management and Sharing Plan. Stops on human-subjects data until consent coverage is established."
+type: software
+authors:
+  - family-names: Decker
+    given-names: Stephen
+    alias: stdecker
+version: "0.1.0"
+date-released: "2026-12-12"
+license: GPL-3.0-or-later
+repository-code: "https://github.com/stdecker/data-deposit"
+keywords:
+  - "research data management"
+  - "data deposition"
+  - "FAIR data"
+  - "data availability"
+  - "open science"
+  - "Claude skill"
